@@ -1,6 +1,6 @@
 ---
 name: nestjs-setup
-description: Cria um projeto NestJS (API) do zero, sem código de exemplo, com a stack de qualidade já configurada - ESLint (flat config type-aware + eslint-config-prettier), Prettier, Husky, lint-staged, commitlint (conventional commits), Vitest (+ UI, cobertura v8, vitest-mock-extended), supertest, Testcontainers (PostgreSQL) e Playwright - e valida tudo no fim com o primeiro commit. Use quando o usuário pedir "novo projeto nestjs", "iniciar api nestjs", "criar api do zero", "nestjs com eslint, prettier, husky e vitest", ou rodar /nestjs-setup. Para projeto que já existe, use a skill de qualidade (claudiosoaresdev-js-quality-setup).
+description: Cria um projeto NestJS (API) do zero, sem código de exemplo, com a stack de qualidade já configurada - ESLint (flat config type-aware + eslint-config-prettier), Prettier, Husky, lint-staged, commitlint (conventional commits), Vitest (+ UI, cobertura v8, vitest-mock-extended), supertest, Testcontainers (PostgreSQL) e Playwright - e valida tudo no fim com o primeiro commit. Use quando o usuário pedir "novo projeto nestjs", "iniciar api nestjs", "criar api do zero", "nestjs com eslint, prettier, husky e vitest", ou rodar /nestjs-setup. Esta skill só cria projeto novo; não serve para projeto que já existe.
 license: MIT
 metadata:
   author: claudiosoaresdev

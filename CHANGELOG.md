@@ -6,6 +6,15 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ## [Unreleased]
 
+### Removed
+
+- Manifests `.claude-plugin/plugin.json` e `marketplace.json`: a skill é instalada por symlink, como descrito no README.
+- Script `deploy` do template, fora da stack de qualidade.
+
+### Fixed
+
+- Referência a `claudiosoaresdev-js-quality-setup` no `SKILL.md` e no README; essa skill não é publicada neste repositório.
+
 ## [1.0.0] - 2026-12-17
 
 ### Added
