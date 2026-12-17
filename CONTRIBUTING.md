@@ -26,4 +26,4 @@ Abra uma [issue](https://github.com/claudiosoaresdev/nestjs-setup/issues/new/cho
 
 ## Versionamento
 
-O projeto segue [SemVer](https://semver.org/lang/pt-BR/). A versão aparece em três lugares e deve ser igual em todos: `CHANGELOG.md`, `.claude-plugin/plugin.json` (e `marketplace.json`) e o `metadata.version` do `SKILL.md`. Cada release ganha uma tag `vX.Y.Z` e uma release no GitHub.
+O projeto segue [SemVer](https://semver.org/lang/pt-BR/). A versão aparece em dois lugares e deve ser igual: o `metadata.version` do `SKILL.md` e a seção da versão no `CHANGELOG.md`. O `validate.mjs` confere os dois. Cada release ganha uma tag `vX.Y.Z` e uma release no GitHub.

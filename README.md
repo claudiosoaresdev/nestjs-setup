@@ -10,7 +10,7 @@ Skill para agentes de IA que cria uma API [NestJS](https://nestjs.com) do zero, 
 
 Todo projeto novo começa com as mesmas horas de configuração: ESLint brigando com o Prettier, hook de git que não roda, Vitest que não resolve os paths, Playwright apontando para a porta errada. Esta skill cria o projeto a partir de um template já validado e prova que tudo funciona antes do primeiro commit.
 
-Para um projeto que já existe, use uma skill de qualidade em vez desta.
+Esta skill só cria projetos novos. Não use para um projeto que já existe.
 
 ## O que instala
 
